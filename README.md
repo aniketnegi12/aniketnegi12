@@ -52,6 +52,7 @@
 
 | Project | What it is |
 | --- | --- |
+| <img src="assets/logo-dish-ledger.svg" width="26" alt=""> [Dish Ledger](https://aniketnegi12-dish-ledger.vercel.app) | Multi-user subscriber ledger for a cable TV shop — React, Express, Turso; private ledger per owner, admin opens any |
 | [cloud-bank](https://github.com/Aniketnegi12/cloud-bank) | Banking web app built with HTML, CSS and JavaScript |
 | [PBL-OS-and-DBMS](https://github.com/Aniketnegi12/PBL-OS-and-DBMS) | OS + DBMS concepts demoed in JavaScript |
 | [PBL-DAA](https://github.com/Akansh475/PBL-DAA) | Design & analysis of algorithms in C++ |
